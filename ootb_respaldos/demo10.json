@@ -1,0 +1,125 @@
+{
+  "instancia": "demo10",
+  "registros": {
+    "sysauto_script:2c5b60b52fe7b6102e40444fafa4e345": {
+      "tabla": "sysauto_script",
+      "sys_id": "2c5b60b52fe7b6102e40444fafa4e345",
+      "nombre": "AIValue - CH Historic Collection Aggrn",
+      "foto_inicial": {
+        "name": "AIValue - CH Historic Collection Aggrn",
+        "sys_class_name": "sysauto_script",
+        "sys_scope": "be830175ff2022108896ffffffffffdd",
+        "active": "true",
+        "run_type": "periodically",
+        "run_period": "1970-01-01 03:00:00",
+        "run_time": "1970-01-01 03:00:00",
+        "run_start": "2026-03-09 05:00:00"
+      },
+      "foto_inicial_en": "2026-12-04T21:04:00+00:00",
+      "original": {
+        "run_period": "1970-01-01 03:00:00"
+      },
+      "estado": "modificado",
+      "nota": "Registrado retroactivamente: el cambio se hizo con actualizar_registro antes de existir Modo OOTB. Valores originales leídos de la instancia justo antes del cambio.",
+      "historial": [
+        {
+          "fecha": "2026-12-04T21:04:59+00:00",
+          "accion": "respaldo",
+          "antes": {
+            "run_period": "1970-01-01 03:00:00"
+          },
+          "motivo": "Reducir carga: corría cada 3 h con hasta 32 min y 554k SQL por corrida"
+        },
+        {
+          "fecha": "2026-12-04T21:04:59+00:00",
+          "accion": "cambio",
+          "despues": {
+            "run_period": "1970-01-01 12:00:00"
+          },
+          "motivo": "Reducir carga: corría cada 3 h con hasta 32 min y 554k SQL por corrida"
+        }
+      ]
+    },
+    "sysauto_script:cab8b57effcd5210c1fbffffffffffdc": {
+      "tabla": "sysauto_script",
+      "sys_id": "cab8b57effcd5210c1fbffffffffffdc",
+      "nombre": "Sync Now Assist AI Assets",
+      "foto_inicial": {
+        "name": "Sync Now Assist AI Assets",
+        "sys_class_name": "sysauto_script",
+        "sys_scope": "568c9a41432302105220ef0a7ab8f2b0",
+        "active": "true",
+        "run_type": "periodically",
+        "run_period": "1970-01-01 01:00:00",
+        "run_time": "1969-12-31 18:30:00",
+        "run_start": "2025-04-01 00:00:00"
+      },
+      "foto_inicial_en": "2026-12-04T21:04:00+00:00",
+      "original": {
+        "run_period": "1970-01-01 01:00:00"
+      },
+      "estado": "modificado",
+      "nota": "Registrado retroactivamente: el cambio se hizo con actualizar_registro antes de existir Modo OOTB. Valores originales leídos de la instancia justo antes del cambio.",
+      "historial": [
+        {
+          "fecha": "2026-12-04T21:05:00+00:00",
+          "accion": "respaldo",
+          "antes": {
+            "run_period": "1970-01-01 01:00:00"
+          },
+          "motivo": "Reducir carga: corría cada hora con 7-11 min y 165k SQL por corrida"
+        },
+        {
+          "fecha": "2026-12-04T21:05:00+00:00",
+          "accion": "cambio",
+          "despues": {
+            "run_period": "1970-01-01 03:00:00"
+          },
+          "motivo": "Reducir carga: corría cada hora con 7-11 min y 165k SQL por corrida"
+        }
+      ]
+    },
+    "sysauto_script:8f7da52537c62210e5194cae64924b77": {
+      "tabla": "sysauto_script",
+      "sys_id": "8f7da52537c62210e5194cae64924b77",
+      "nombre": "AIValue Update Testing Status of Draft Templates",
+      "foto_inicial": {
+        "name": "AIValue Update Testing Status of Draft Templates",
+        "sys_class_name": "sysauto_script",
+        "sys_scope": "be830175ff2022108896ffffffffffdd",
+        "active": "true",
+        "run_type": "periodically",
+        "run_period": "1970-01-01 00:01:00",
+        "run_time": "1969-12-31 18:30:00",
+        "run_dayofweek": "1",
+        "run_dayofmonth": "1",
+        "run_start": "2025-06-10 06:44:48",
+        "conditional": "false",
+        "condition": ""
+      },
+      "foto_inicial_en": "2026-12-05T21:58:24+00:00",
+      "original": {
+        "run_period": "1970-01-01 00:01:00"
+      },
+      "historial": [
+        {
+          "fecha": "2026-12-05T21:58:24+00:00",
+          "accion": "respaldo",
+          "antes": {
+            "run_period": "1970-01-01 00:01:00"
+          },
+          "motivo": "Corría cada minuto sin trabajo: 0 plantillas de valor en borrador/prueba"
+        },
+        {
+          "fecha": "2026-12-05T21:58:25+00:00",
+          "accion": "cambio",
+          "despues": {
+            "run_period": "1970-01-01 01:00:00"
+          },
+          "motivo": "Corría cada minuto sin trabajo: 0 plantillas de valor en borrador/prueba"
+        }
+      ],
+      "estado": "modificado"
+    }
+  }
+}

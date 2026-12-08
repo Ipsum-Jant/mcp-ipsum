@@ -1,0 +1,26 @@
+# Registro de instancias ServiceNow.
+# Aquí NO van contraseñas: solo el nombre de la variable de entorno que las contiene (.env).
+#
+# environment: dev | test | prod
+#   dev  -> se permite leer y escribir
+#   test -> se permite leer y escribir
+#   prod -> solo lectura (las escrituras se rechazan)
+
+instances:
+  pdi:
+    url: https://dev495459.service-now.com
+    environment: dev
+    description: PDI personal para pruebas del MCP
+    auth:
+      type: basic
+      user_env: SN_PDI_USER
+      password_env: SN_PDI_PASSWORD
+
+  demo10:
+    url: https://ipsumtechnologyscdemo10.service-now.com
+    environment: dev
+    description: Instancia demo IPSUM (scdemo10)
+    auth:
+      type: basic
+      user_env: SN_DEMO10_USER
+      password_env: SN_DEMO10_PASSWORD
